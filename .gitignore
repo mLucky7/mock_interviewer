@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.env*
+!.env.example
+*.db*
+*.sqlite*
+*.log
+artifacts/
+.local/
+playwright-report/
+test-results/
+.claude/settings.local.json
+benchmark/results/
